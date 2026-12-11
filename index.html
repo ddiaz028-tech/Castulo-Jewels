@@ -1,213 +1,104 @@
+
+<!DOCTYPE html>
 <!-- Diego Díaz Catulo -->
-<!-- Programcaión y arquitectura web-->
+<!-- Programación y arquitectura web -->
 <!-- Entregable 4 y 5 -->
-<!------------------------------------------------------------------->
-                   <!-- Entregable 4-->
-<!----------------------------------------------------------------->
-                <!-- 4 de diciembre 2026-->
-<!----------------------------------------------------------------->
- <!DOCTYPE html>
-<html>
+<!-- 4 de diciembre 2026 -->
+<html lang="es">
 <head>
-    <!-- META DATOS-->
+  <!--=============== META DATOS ===============-->
   <meta charset="UTF-8">
   <meta name="description" content="Desarrollo web para una página de venta de joyería para hombre">
   <meta name="author" content="Diego Díaz Catulo">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-<title>castulo-jewels</title>
 
-<!--=============== ENLACES PARA TIPO DE LETRA  ===============-->
+  <title>CASTULO JEWELS | Joyería para hombre</title>
+
+  <!--=============== ENLACES PARA TIPO DE LETRA ===============-->
 
 
-<!--=============== ENLACES PARA ESTILOS  ===============-->
-<Link rel="stylesheet" href="css/style.css">
+  <!--=============== ENLACE PARA LOS ICONOS ===============-->
+  <link rel="icon" type="image/jpeg" href="img/logo.jpeg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
+  <!--=============== ENLACE PARA ESTILOS ===============-->
+  <link rel="stylesheet" href="css/style.css">
 </head>
+
 <!--=============== INICIO DEL BODY ===============-->
-<!-- ENCABEZADO Y BARRA DDE NAVEGACION-->
-  <header class="site-header" id="inicio-castulo-jewels">
-   <!-- Aqui va el logo de la empresa -->
-<div class="container header-castulo-jewels">
-      <a href="#inicio" class="logo-castulo-jewels">
-        <img src="img/logo.jpeg" alt="Logo de castulo-jewels">
-      </a>
-
-<!-- Aquí van las opciones de navegación -->
-    <nav class="main-nav" aria-label="Navegación principal">
-      <a class="main-nav__link" href="#inicio">Inicio</a>
-      <a class="main-nav__link" href="productos">Productos</a>
-      <a class="main-nav__link" href="#contacto">Contacto</a>
-    </nav>
-
-
-    <!-- MODAL para pantallas pequeñas -->
-    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
-      <span class="menu-toggle__line"></span>
-      <span class="menu-toggle__line"></span>
-    </button>
-</div>
-</header>
-
-
-<!-- Menú desplegable móvil. para el modal. -->
-  <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
-    <a href="#inicio">Inicio</a>
-    <a href="productos">Productos</a>
-    <a href="#contacto">Contacto</a>
-  </nav>
-
-  <!--=============== SECCION PRINCIPAL ===============-->
-  <!-- Hero:-->
-  <main>
-  <!--seccion de inicio del hero-->
-<section class="intro" aria-labelledby="intro-title" id="inicio">
-      <h1 class="intro-title" id="intro-title">Brilla<br><span>Como joya</span></h1>
-      <p class="intro-description">Descubre tu brillo</p>
-    </section>
-
-<!--seccion del hero: video y las dos imagenes -->
-<!-- Aqui va el video y las dos imagenes -->
-<!--  IMAGEN 1-->
-    <article class="media-card"> 
-        <!-- Reemplaza trayectoria.jpg por el nombre de tu fotografía. -->
-<img
-          class="media-card__media media-card__image"
-          src="img/joya 1.jpeg"
-          alt="Foto joya 1"
-          loading="lazy">
-
-
-
-
-        <div class="media-card__shade" aria-hidden="true"></div>
-
-
-
-
-        <div class="media-card__content">
-          <p class="media-card__number"> Joya 1</p>
-          <h2 class="media-card__title">cubana<br>22</h2>
-          <a class="media-card__link" href="#contacto">Conocer más <span aria-hidden="true">↗</span></a>
-        </div>
-      </article>
-
-<!-- video-->
- <article class="media-card media-cardvideo" data-video-card>
-        <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
-        <video
-          class="media-card media-card-video"
-          data-hover-video
-          muted
-          loop
-          playsinline
-          preload="metadata"
-          poster="img/hero.MP4"
-          aria-label="Video de presentación">
-          <source src="img/hero.MP4" type="video/mp4">
-          Tu navegador no puede reproducir este video.
-        </video>
-
-
-
-
-        <!-- Capa oscura que permite leer el texto sobre el video -->
-        <div class="media-card__shade" aria-hidden="true"></div>
-
-
-
-
-        <!-- Texto que aparece sobre el panel -->
-        <div class="media-card__content">
-          <p class="media-card__number"> TECHIY</p>
-          <h2 class="media-card__title">MÁS ALLÁ<br>QUE TECNOLOGÍA</h2>
-          <a class="media-card__link" href="#contacto">Descubrir <span aria-hidden="true">↗</span></a>
-        </div>
-
-
-
-
-        <!-- Control visible en pantallas táctiles y accesible con teclado -->
-        <button class="video-toggle" type="button" data-video-toggle aria-label="Reproducir video" aria-pressed="false">
-          <span class="video-toggle__icon" data-toggle-icon aria-hidden="true">▶</span>
-          <span class="video-toggle__text" data-toggle-text>Reproducir video</span>
-        </button>
-      </article>
-
-<!-- INICIO DEL BODY-->      
 <body>
-<!-- Encabezado y barra de navegación -->
-<header class="site-header" id="inicio-paw-paradise">
-   <!-- Aqui va el logo de mi negocio -->
 
-   <div class="container header-paw-paradise">
-      <a href="#inicio" class="site-logo">
-        <img src="img/logo.jpeg" alt="Logo de PAW-PARADISE">
+  <!--=============== ENCABEZADO Y BARRA DE NAVEGACIÓN ===============-->
+  <header class="site-header" id="inicio-castulo-jewels">
+
+    <!-- Aquí va el logo de la empresa -->
+    <div class="container header-castulo-jewels">
+      <a href="#inicio" class="logo-castulo-jewels">
+        <img src="img/logo.jpeg" alt="Logo de Castulo Jewels">
       </a>
 
-<!-- Aqui van las opciones de navegación-->
-    <nav class="main-nav" aria-label="Navegación principal">
-      <a class="main-nav__link" href="#inicio">Inicio</a>
-      <a class="main-nav__link" href="#productos">Productos</a>
-      <a class="main-nav__link" href="#contacto">Contacto</a>
-    </nav>
+      <!-- Aquí van las opciones de navegación -->
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a class="main-nav__link" href="#inicio">Inicio</a>
+        <a class="main-nav__link" href="#productos">Productos</a>
+        <a class="main-nav__link" href="#contacto">Contacto</a>
+      </nav>
 
+      <!-- Icono para el carrito de compras -->
+      <div class="header-carry">
+        <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__label">Carrito</span>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+        </button>
 
-    <!-- MODAL para pantallas pequeñas -->
-    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
-      <span class="menu-toggle__line"></span>
-      <span class="menu-toggle__line"></span>
-    </button>
+        <!-- MODAL para pantallas pequeñas -->
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- Menú desplegable móvil. para el modal. -->
+  <!-- Menú desplegable móvil, para el modal -->
   <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
     <a href="#inicio">Inicio</a>
     <a href="#productos">Productos</a>
     <a href="#contacto">Contacto</a>
   </nav>
 
-<!-- ======================= sección principal ===========================-->
-<!-- hero: -->
-<main>
-<!-- sección de inicio del hero-->
-<section class="intro" aria-labelledby="intro-title" id="inicio">
-      <h1 class="intro-title" id="intro-title">TODO PARA TU<br><span>MEJOR AMIGO</span></h1>
-      <p class="intro-description">Descubre productos diseñados para consentir, cuidar y hacer feliz a tu mascota.</p>
+  <!--=============== SECCIÓN PRINCIPAL ===============-->
+  <main>
+
+    <!-- HERO (presentación de la empresa) -->
+    <section class="intro" aria-labelledby="intro-title" id="inicio">
+      <h1 class="intro-title" id="intro-title">Brilla<br><span>como joya</span></h1>
+      <p class="intro-description">Descubre tu brillo con joyería diseñada para hombre.</p>
     </section>
 
-<!-- scción del hero: video y las imagenes-->
-  <section class="gallery" id="galeria" aria-label="Galería principal">
-<!-- Aquí va el video y las dos imagenes -->
- <!--  IMAGEN 1-->
-    <article class="media-card"> 
-        <!-- Reemplaza trayectoria.jpg por el nombre de tu fotografía. -->
+    <!--=============== GALERÍA: VIDEO Y DOS IMÁGENES ===============-->
+    <section class="gallery" id="galeria" aria-label="Galería principal">
+
+      <!-- IMAGEN 1 -->
+      <article class="media-card">
         <img
           class="media-card__media media-card__image"
           src="img/imagenhero1.jpeg"
-          alt="Foto xxxxx"
+          alt="Cadena cubana de Castulo Jewels"
           loading="lazy">
-
-
-
 
         <div class="media-card__shade" aria-hidden="true"></div>
 
-
-
-
         <div class="media-card__content">
-          <p class="media-card__number"> PAW PARADISE</p>
-          <h2 class="media-card__title">EL BIENESTAR<br>DE TU MEJOR AMIGO</h2>
-          <a class="media-card__link" href="#contacto">Conocer más <span aria-hidden="true">↗</span></a>
+          <p class="media-card__number">Nuestra colección</p>
+          <h2 class="media-card__title">Cubana<br>22</h2>
+          <a class="media-card__link" href="#productos">Conocer más <span aria-hidden="true">↗</span></a>
         </div>
       </article>
 
-<!-- VIDEO -->
-
-<article class="media-card media-cardvideo" data-video-card>
-        <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
+      <!-- VIDEO -->
+      <article class="media-card media-cardvideo" data-video-card>
         <video
           class="media-card media-card-video"
           data-hover-video
@@ -215,30 +106,21 @@
           loop
           playsinline
           preload="metadata"
-          poster="img/hero.mp4"
+          poster="img/imagenhero2.jpeg"
           aria-label="Video de presentación">
-          <source src="img/hero.mp4" type="video/mp4">
+          <source src="video.mp4 jewels" type="video/mp4">
           Tu navegador no puede reproducir este video.
-        </video>
-
-
-
+      </video>
 
         <!-- Capa oscura que permite leer el texto sobre el video -->
         <div class="media-card__shade" aria-hidden="true"></div>
 
-
-
-
         <!-- Texto que aparece sobre el panel -->
         <div class="media-card__content">
-          <p class="media-card__number"> PAW PARADISE</p>
-          <h2 class="media-card__title">TODO PARA<br>CONSENTIR A TU MASCOTA</h2>
-          <a class="media-card__link" href="#contacto">Descubrir <span aria-hidden="true">↗</span></a>
+          <p class="media-card__number">Castulo Jewels</p>
+          <h2 class="media-card__title">Estilo<br>que brilla</h2>
+          <a class="media-card__link" href="#productos">Descubrir <span aria-hidden="true">↗</span></a>
         </div>
-
-
-
 
         <!-- Control visible en pantallas táctiles y accesible con teclado -->
         <button class="video-toggle" type="button" data-video-toggle aria-label="Reproducir video" aria-pressed="false">
@@ -246,130 +128,145 @@
           <span class="video-toggle__text" data-toggle-text>Reproducir video</span>
         </button>
       </article>
-      
 
-<!--  IMAGEN 2-->
-    <article class="media-card"> 
-        <!-- Reemplaza trayectoria.jpg por el nombre de tu fotografía. -->
-<img
+      <!-- IMAGEN 2 -->
+      <article class="media-card">
+        <img
           class="media-card__media media-card__image"
-          src="img/imagenhero2.jpeg"
-          alt="Foto xxxxx"
+          src="img/cubana jesus.jpeg"
+          alt="Joyería para hombre de Castulo Jewels"
           loading="lazy">
-
-
-
 
         <div class="media-card__shade" aria-hidden="true"></div>
 
-
-
-
         <div class="media-card__content">
-          <p class="media-card__number"> TRAYECTORIA</p>
-          <h2 class="media-card__title">EL CAMINO<br>RECORRIDO</h2>
-          <a class="media-card__link" href="#contacto">Conocer más <span aria-hidden="true">↗</span></a>
+          <p class="media-card__number">Hecho para ti</p>
+          <h2 class="media-card__title">Más que<br>una joya</h2>
+          <a class="media-card__link" href="#contacto">Ver más <span aria-hidden="true">↗</span></a>
         </div>
       </article>
-      
-      </section>
-<!-- ======================= SECCIÓN PARA SELECCIONAR LOS PRODUCTOS ===========================-->
-<div class="category-bar" role="tablist" aria-label="Categorías de productos">
-        <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
-          <i class="fa-solid fa-utensils" aria-hidden="true"></i> Todos
-        </button>
 
-        <button class="category-pill" type="button" data-category="juguetes" role="tab" aria-selected="false">
-          <i class="fa-solid fa-toy" aria-hidden="true"></i> Juguetes
-        </button>
+    </section>
 
-        <button class="category-pill" type="button" data-category="ropa" role="tab" aria-selected="false">
-          <i class="fa-solid fa-hotdog" aria-hidden="true"></i> Ropa
-        </button>
+    <!--=============== SECCIÓN PARA SELECCIONAR LOS PRODUCTOS ===============-->
+    <div class="category-bar" id="productos" role="tablist" aria-label="Categorías de productos">
+      <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
+        <i class="fa-solid fa-gem" aria-hidden="true"></i> Todos
+      </button>
+      <button class="category-pill" type="button" data-category="cadenas" role="tab" aria-selected="false">
+        <i class="fa-solid fa-link" aria-hidden="true"></i> Cadenas
+      </button>
+      <button class="category-pill" type="button" data-category="anillos" role="tab" aria-selected="false">
+        <i class="fa-solid fa-ring" aria-hidden="true"></i> Anillos
+      </button>
+      <button class="category-pill" type="button" data-category="pulseras" role="tab" aria-selected="false">
+        <i class="fa-solid fa-circle-notch" aria-hidden="true"></i> Pulseras
+      </button>
+    </div>
 
-        <button class="category-pill" type="button" data-category="extras" role="tab" aria-selected="false">
-          <i class="fa-solid fa-bowl-food" aria-hidden="true"></i> Comidas &amp; Extras
-        </button>
-      </div>
-
-
-<!-- ======================= SECCIÓN PARA EL CARRITO DE COMPRAS ===========================-->
-
-<!-- ======================= SECCIÓN PARA LAS PROMOCIONES, OFERTAS O NOTICIAS ===========================-->
-<section id="contacto" class="newsletter">
+    <!--=============== SECCIÓN PARA PROMOCIONES U OFERTAS ===============-->
+    <section id="contacto" class="newsletter">
       <div class="container newsletter-inner">
         <div>
           <h2>Promociones del mes</h2>
-          <p>LLevate un 50% de descuento en tu próxima compra</p>
+          <p>Llévate un 50% de descuento en tu próxima compra.</p>
         </div>
         <form id="subscribeForm" class="subscribe-form" novalidate>
-          <input id="email" type="email" placeholder="Tu correo electrónico" required />
+          <input id="email" type="email" placeholder="Tu correo electrónico" required>
           <button class="btn-promo" type="submit">Pedir tu descuento</button>
         </form>
         <div id="formMessage" class="form-message"></div>
       </div>
     </section>
-</main>
 
-<!-- ======================= SECCIÓN FOOTER ===========================-->
-<footer class="footer-paw-paradise"></footer>
-<!--logo del footer-->
-<div class="footer-logo">
-    <img src="img/logo.jpeg" alt="logo-paw-paradise" width="120" height="80">
-</div>
+    <!--=============== SECCIÓN PARA EL CARRITO (GRID DE PRODUCTOS) ===============-->
+    <div class="castulo-grid" id="castulo-grid"></div>
 
-<!-- Enlaces -->
-    <div class="footer-links">
-      <div class="footer-col">
-        <h4>UBICACIÓN</h4>
-        <ul>
-          <li><a href="#productos">LA ROMA</a></li>
-          <li><a href="#productos">SAN ANTONIO</a></li>
-        </ul>
+  </main>
+
+  <!--=============== IMPORTANTE: CARRO DE COMPRAS ===============-->
+  <div class="cart-castulo" id="cart-castulo" hidden></div>
+
+  <!-- Panel lateral (drawer) del carrito de compras -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-castulo-header">
+      <h3>Tu pedido</h3>
+      <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div class="cart-castulo-body" id="cart-items">
+      <p class="cart-empty">Tu carrito está vacío. Agrega productos desde la tienda.</p>
+    </div>
+
+    <div class="cart-castulo-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0 MXN</strong>
+      </div>
+      <div class="cart-footer-actions">
+        <button class="btn-secondary" id="cart-clear" type="button">Vaciar</button>
+        <button class="btn-primary" id="cart-checkout" type="button">Finalizar pedido</button>
+      </div>
+    </div>
+  </aside>
+
+  <!--=============== SECCIÓN FOOTER ===============-->
+  <footer class="footer-castulo-jewels">
+    <div class="container footer-grid">
+
+      <!-- Logo -->
+      <div class="footer-logo">
+        <img src="img/logo.jpeg" alt="Logo de Castulo Jewels" width="120" height="80">
       </div>
 
+      <!-- Enlaces -->
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Ubicación</h4>
+          <ul>
+            <li><a href="#productos">La Roma</a></li>
+            <li><a href="#productos">San Antonio</a></li>
+          </ul>
+        </div>
 
-      <div class="footer-col">
-        <h4>PAW-PARADISE</h4>
-        <ul>
-          <li><a href="#inicio">Inicio</a></li>
-          <li><a href="#galeria">Galeria</a></li>
-        </ul>
+        <div class="footer-col">
+          <h4>Castulo Jewels</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#galeria">Galería</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Atención al cliente</h4>
+          <ul>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#contacto">Ayuda</a></li>
+          </ul>
+        </div>
       </div>
-
-
-      <div class="footer-col">
-        <h4>ATENCION AL CLIENTE</h4>
-        <ul>
-          <li><a href="#contacto">Contacto</a></li>
-          <li><a href="#ayuda">Ayuda</a></li>
-        </u
-l>  
     </div>
-  </div>
 
-  <!-- Redes sociales -->
-  <div class="footer-social">
-    <div class="container social-icons">
-      <a href="https://www.facebook.com/?locale=es_LA"><i class="fa-brands fa-facebook-f"></i></a>
-      <a href="https://www.instagram.com/diegodiazaaa?lqvp=MXgzaGdnNGhhaGlkdw%3D%3D&utm_source=qr" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-      <a href="https://www.youtube.com/?app=desktop&hl=es" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-      
+    <!-- Redes sociales -->
+    <div class="footer-social">
+      <div class="container social-icons">
+        <a href="https://www.facebook.com/?locale=es_LA" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/diegodiazaaa" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      </div>
     </div>
-  </div>
 
-  <div class="footer-bottom">
+    <!-- Derechos de autor -->
+    <div class="footer-bottom">
       <div class="container">&copy; <span id="anio"></span> Castulo Jewels. Todos los derechos reservados.</div>
     </div>
+  </footer>
 
-</footer>
-
-<!--Enlaces el js de los iconoa-->
-<script src="https://kit.fontawesome.com/a2b5e6b6a7.js" crossorigin="anonymous"></script>
-
-<script src="js/script.js"></script>
-
+  <!--=============== ENLACE AL JS DE LA PÁGINA ===============-->
+  <script src="js/script.js"></script>
 
 </body>
-
 </html>
+```
