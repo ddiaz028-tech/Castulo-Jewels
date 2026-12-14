@@ -193,73 +193,412 @@ videoCards.forEach((card) => {
 const productossaraijewels = [
     {
       id: 1,
-      nombre: "Collar Golden Charm",
-      categoria: "collares",
-      imagen:"img/1.jpg",
-      etiqueta: "Collares",
-      descripcion: "Collar dorado con dijes y detalles elegantes, ideal para complementar cualquier outfit.",
-      precio: 250
+      nombre: "Cadena Rayo",
+      categoria: "cadenas",
+      image:"img/cadena rayo.jpeg",
+      etiqueta: "Cadenas",
+      descripcion: "Cadena rayo dorada con detalles elegantes.",
+      precio: 2500000
     },
     {
       id: 2,
-      nombre: "Collar Golden Layers",
-      categoria: "collares",
-      imagen:"img/2.jpg",
-      etiqueta: "Collares",
-      descripcion: "Set de collares dorados en diferentes largos, perfectos para crear un look delicado.",
-      precio: 300
+      nombre: "Cadena pokemon",
+      categoria: "cadenas",
+      image:"img/cadena pokemon.jpeg",
+      etiqueta: "Cadenas",
+      descripcion: "Cadena pokemon dorada con detalles elegantes.",
+      precio: 3000000
     },
     {
       id: 3,
-      nombre: "Collar Pearl Elegance",
-      categoria: "collares",
-      imagen:"img/3.jpg",
-      etiqueta: "Collares",
-      descripcion: "Collares de perlas con detalles dorados que aportan un toque femenino y sofisticado.",
-      precio: 320
+      nombre: "Cadena scream",
+      categoria: "cadenas",
+      image:"img/cadena scream.jpeg",
+      etiqueta: "Cadenas",
+      descripcion: "Cadena scream dorada con detalles elegantes.",
+      precio: 3200000
     },
     {
       id: 4,
-      nombre: "CollarGolden Drop",
-      categoria: "collares",
-      imagen:"img/4.jpg",
-      etiqueta: "Collares ",
-      descripcion: "Collar dorado de diseño delicado con pequeños detalles colgantes.",
-      precio: 280
+      nombre: "Cadenas 1",
+      categoria: "cadenas",
+      image:"img/cadenas 1.jpeg",
+      etiqueta: "Cadenas",
+      descripcion: "Cadena diamante.",
+      precio: 280000
     },
     {
       id: 5,
-      nombre: "Starry Necklace",
-      categoria: "collares",
-      imagen:"img/5.jpg",
-      etiqueta: "Collares",
-      descripcion: "Collar con dije de estrella dorada y detalles de colores que destacan cualquier look.",
-      precio: 330
+      nombre: "cadenas 2",
+      categoria: "cadenas",
+      image:"img/cadenas 2.jpeg",
+      etiqueta: "Cadenas",
+      descripcion: "Cadena color.",
+      precio: 33000000
     },
     {
       id: 6,
-      nombre: "Collar Vintage Charms",
-      categoria: "collares",
-      imagen:"img/6.jpg",
-      etiqueta: "Collares",
-      descripcion: "Collares dorados con dijes de inspiración vintage y diseños únicos.",
-      precio: 300
+      nombre: "Cadena ice",
+      categoria: "cadenas",
+      image:"img/cadena ice.jpeg",
+      etiqueta: "Cadenas",
+      descripcion: "Cadena ice dorada con detalles elegantes.",
+      precio: 300000
     },
     {
       id: 7,
-      nombre: "Limonada de Coco",
-      categoria: "bebidas",
-      etiqueta: "Bebidas",
-      descripcion: "Refrescante limonada natural cremosa preparada al momento.",
-      precio: 60
+      nombre: "anillo 1",
+      categoria: "anillos",
+      image: "img/anillo 1.jpeg",
+      etiqueta: "Anillos",
+      descripcion: "Anillo dorado con detalles elegantes.",
+      precio: 600000
     },
+
     {
       id: 8,
-      nombre: "Malteada de Vainilla",
-      categoria: "bebidas",
-      etiqueta: "Bebidas",
-      descripcion: "Helado artesanal batido con crema chantilly.",
-      precio: 85
+      nombre: "anillo 2",
+      categoria: "anillos",
+      image: "img/anillo 2.jpeg",
+      etiqueta: "Anillos",
+      descripcion: "Anillo plateado con detalles elegantes.",
+      precio: 700000
+    },
+    {
+      id: 9,
+      nombre: "anillo 3",
+      categoria: "anillos",
+      image: "img/anillo 3.jpeg",
+      etiqueta: "Anillos",
+      descripcion: "Anillo plateado con detalles elegantes.",
+      precio: 700000
+    },
+    {
+      id: 10,
+      nombre: "anillo 4",
+      categoria: "anillos",
+      image: "img/anillo 4.jpeg",
+      etiqueta: "Anillos",
+      descripcion: "Anillo plateado con detalles elegantes.",
+      precio: 9900000
+    },
+    {
+      id: 11,
+      nombre: "anillo 5",
+      categoria: "anillos",
+      image: "img/anillo 5.jpeg",
+      etiqueta: "Anillos",
+      descripcion: "Anillo plateado con detalles elegantes.",
+      precio: 7500000
+    },
+    {
+      id: 12,
+      nombre: "anillo 6",
+      categoria: "anillos",
+      image: "img/anillo 6.jpeg",
+      etiqueta: "Anillos",
+      descripcion: "Anillo plateado con detalles elegantes.",
+      precio: 10000000
+    },
+    {
+      id: 13,
+      nombre: "bracalete 1",
+      categoria: "pulseras",
+      image: "img/bracaalete 1.jpeg",
+      etiqueta: "pulsera",
+      descripcion: "Bracalete plateado con detalles elegantes.",
+      precio: 700000
+    },
+    {
+      id: 14,
+      nombre: "bracalete 2",
+      categoria: "pulseras",
+      image: "img/bracalete 2.jpeg",
+      etiqueta: "pulsera",
+      descripcion: "Bracalete plateado con detalles elegantes.",
+      precio: 700000
+    },
+    {
+      id: 15,
+      nombre: "pulsera 3",
+      categoria: "pulseras",
+      image: "img/pulsera 3.jpeg",
+      etiqueta: "pulsera",
+      descripcion: "Pulsera plateada con detalles elegantes.",
+      precio: 700000
+    },
+    {
+      id: 16,
+      nombre: "pulsera 4",
+      categoria: "pulseras",
+      image: "img/pulsera 4.jpeg",
+      etiqueta: "pulsera",
+      descripcion: "Pulsera plateada con detalles elegantes.",
+      precio: 700000
+    },
+    {
+      id: 17,
+      nombre: "pulsera 5",
+      categoria: "pulseras",
+      image: "img/pulsera 5.jpeg",
+      etiqueta: "pulsera",
+      descripcion: "pulsera plateada con detalles elegantes.",
+      precio: 700000
+    },
+    {
+      id: 18,
+      nombre: "pulsera 6",
+      categoria: "pulseras",
+      image: "img/pulsera 6.jpeg",
+      etiqueta: "pulsera",
+      descripcion: "pulsera con detalles elegantes.",
+      precio: 700000
     }
   ];
 
+
+   //
+
+   //flitro para seleccionar los alimentos ,productos , etc
+const gridProductos = document.getElementById("castulo-grid");
+const botonesCategoria = document.querySelectorAll(".category-pill");
+
+const cartTrigger = document.getElementById("cart-trigger");
+const cartDrawer = document.getElementById("cart-drawer");
+const cartBackdrop = document.getElementById("cart-castulo");
+const cartClose = document.getElementById("cart-close");
+const cartItemsContainer = document.getElementById("cart-items");
+const cartCount = document.getElementById("cart-count");
+const cartTotal = document.getElementById("cart-total");
+const cartClear = document.getElementById("cart-clear");
+const cartCheckout = document.getElementById("cart-checkout");
+
+
+let carrito = [];
+let categoriaActual = "todos";
+
+
+// 1. Renderizar productos según la categoría seleccionada
+function renderizarProductos(categoria) {
+  if (!gridProductos) return;
+
+
+  const productosFiltrados =
+    categoria === "todos"
+      ? productossaraijewels
+      : productossaraijewels.filter((item) => item.categoria === categoria);
+
+
+  if (productosFiltrados.length === 0) {
+    gridProductos.innerHTML = `<p class="cart-empty">No hay productos disponibles en esta categoría.</p>`;
+    return;
+  }
+
+
+  gridProductos.innerHTML = productosFiltrados
+    .map((producto) => {
+      // Usa la imagen personalizada de tu carpeta o una por defecto si aún no la asignas
+      const rutaImagen = producto.image || "img/cubana jesus.jpeg";
+
+
+      return `
+        <article class="product-card">
+          <div class="product-card__img-wrap">
+            <img
+              class="product-card__img"
+              src="${rutaImagen}"
+              alt="${producto.nombre}"
+              loading="lazy"
+            />
+            <span class="product-card__badge">${producto.etiqueta}</span>
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">${producto.nombre}</h3>
+            <p class="product-card__desc">${producto.descripcion}</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">$${producto.precio} MXN</span>
+              <button
+                class="btn-add-cart"
+                type="button"
+                onclick="agregarAlCarrito(${producto.id})"
+              >
+                <i class="fa-solid fa-plus" aria-hidden="true"></i> Agregar
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+}
+
+
+// 2. Eventos para los botones de categorías
+botonesCategoria.forEach((boton) => {
+  boton.addEventListener("click", () => {
+    botonesCategoria.forEach((btn) => {
+      btn.classList.remove("is-active");
+      btn.setAttribute("aria-selected", "false");
+    });
+
+
+    boton.classList.add("is-active");
+    boton.setAttribute("aria-selected", "true");
+
+
+    categoriaActual = boton.dataset.category;
+    renderizarProductos(categoriaActual);
+  });
+});
+
+
+// 3. Funciones del carrito de compras
+function abrirCarrito() {
+  cartDrawer.classList.add("is-open");
+  cartDrawer.setAttribute("aria-hidden", "false");
+  cartBackdrop.hidden = false;
+}
+
+
+function cerrarCarrito() {
+  cartDrawer.classList.remove("is-open");
+  cartDrawer.setAttribute("aria-hidden", "true");
+  cartBackdrop.hidden = true;
+}
+
+
+function agregarAlCarrito(idProducto) {
+  const producto = productossaraijewels.find((item) => item.id === idProducto);
+  if (!producto) return;
+
+
+  const existente = carrito.find((item) => item.id === idProducto);
+  if (existente) {
+    existente.cantidad += 1;
+  } else {
+    carrito.push({
+      ...producto,
+      image: producto.image || "img/cubana jesus.jpeg",
+      cantidad: 1
+    });
+  }
+
+
+  actualizarCarritoUI();
+  abrirCarrito();
+}
+
+
+function cambiarCantidad(idProducto, delta) {
+  const item = carrito.find((prod) => prod.id === idProducto);
+  if (!item) return;
+
+
+  item.cantidad += delta;
+  if (item.cantidad <= 0) {
+    eliminarDelCarrito(idProducto);
+    return;
+  }
+
+
+  actualizarCarritoUI();
+}
+
+
+function eliminarDelCarrito(idProducto) {
+  carrito = carrito.filter((item) => item.id !== idProducto);
+  actualizarCarritoUI();
+}
+
+
+function actualizarCarritoUI() {
+  const totalUnidades = carrito.reduce((acc, item) => acc + item.cantidad, 0);
+  const totalPrecio = carrito.reduce(
+    (acc, item) => acc + item.precio * item.cantidad,
+    0
+  );
+
+
+  cartCount.textContent = totalUnidades;
+  cartTotal.textContent = `$${totalPrecio} MXN`;
+
+
+  if (carrito.length === 0) {
+    cartItemsContainer.innerHTML = `<p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>`;
+    return;
+  }
+
+
+  cartItemsContainer.innerHTML = carrito
+    .map(
+      (item) => `
+      <div class="cart-item">
+        <img
+          class="cart-item__thumb"
+          src="${item.image}"
+          alt="${item.nombre}"
+        />
+        <div class="cart-item__info">
+          <h4>${item.nombre}</h4>
+          <p>$${item.precio} MXN c/u &middot; Subtotal: $${item.precio * item.cantidad} MXN</p>
+        </div>
+        <div class="cart-item__controls">
+          <button
+            class="qty-btn"
+            type="button"
+            aria-label="Disminuir cantidad"
+            onclick="cambiarCantidad(${item.id}, -1)"
+          >-</button>
+          <span>${item.cantidad}</span>
+          <button
+            class="qty-btn"
+            type="button"
+            aria-label="Aumentar cantidad"
+            onclick="cambiarCantidad(${item.id}, 1)"
+          >+</button>
+          <button
+            class="cart-remove-btn"
+            type="button"
+            aria-label="Eliminar producto"
+            onclick="eliminarDelCarrito(${item.id})"
+          >
+            <i class="fa-solid fa-trash" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    `
+    )
+    .join("");
+}
+
+
+// 4. Eventos de apertura, cierre, vaciado y compra
+if (cartTrigger) cartTrigger.addEventListener("click", abrirCarrito);
+if (cartClose) cartClose.addEventListener("click", cerrarCarrito);
+if (cartBackdrop) cartBackdrop.addEventListener("click", cerrarCarrito);
+
+
+if (cartClear) {
+  cartClear.addEventListener("click", () => {
+    carrito = [];
+    actualizarCarritoUI();
+  });
+}
+
+
+if (cartCheckout) {
+  cartCheckout.addEventListener("click", () => {
+    if (carrito.length === 0) {
+      alert("Tu carrito está vacío. Agrega al menos un producto.");
+      return;
+    }
+    alert(`¡Gracias por tu pedido en Castulo Jewels! Total a pagar: ${cartTotal.textContent}`);
+    carrito = [];
+    actualizarCarritoUI();
+    cerrarCarrito();
+  });
+}
+
+
+// Inicializar catálogo al cargar la página
+renderizarProductos(categoriaActual);
